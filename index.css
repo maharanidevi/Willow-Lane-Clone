@@ -1,0 +1,178 @@
+.logo{
+    align-items: center;
+    position: absolute;
+    left: 42vw;
+}
+.navbar{
+    margin-top: 100px;
+}
+.nav-item{
+    font-size:14px;
+    font-weight:600;
+    margin-right: 25px;
+    align-items: center;
+}
+
+
+.content{
+    margin-top: 40px;
+}
+.booktxt{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+   
+}
+.bg_img{
+    background-image: url('one.jpg'); 
+    /* opacity: 0.5; */
+    background-size: cover; 
+    background-position: center; 
+    height: 600px;
+    width: 1600px;
+    /* margin-top: 100px; */
+    align-items: center;
+}
+ .book{
+    height: 70px;
+    width: 500px;
+    background-color: white;
+    border: 2px solid rgb(10, 10, 10);
+    padding: 10px 10px 10px 10px;
+    padding-top: 20px;
+    text-align: center;
+   display: flex;
+   justify-content: center;
+    position: absolute;
+    top: 65vh;
+    left: 34vw;
+     
+} 
+.book1{
+    position: relative;
+    left: 460px;
+    top: 200px;
+    font-style: italic;
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.book:hover{
+    background-color: black;
+    color: aliceblue;
+}
+.para{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:20px;
+    color: gray;
+    
+}
+
+.b1{
+    height: 60px;
+    width: 170px;
+    border-radius: 8px;
+}
+.gel{
+    background-image: url('gel.jpg'); 
+    opacity: 0.5;
+    background-size: cover; 
+    background-position: center; 
+    height: 600px;
+    width: 1600px;
+    margin-top: 100px;
+    align-items: center;
+    
+   
+    
+}
+
+ 
+  .insta{
+    margin-top: 50px;
+  }
+
+.bt2{
+    border-radius: 5px;
+    position: absolute;
+    left: 45vw;
+}
+.footer{
+    margin-top: 200px;
+}
+
+@media (max-width: 576px) {
+    .logo{
+        position: absolute;
+        left: 30vw;
+    }
+    .book{
+        width: 350px;
+        height: 50px;
+        font-size: 20px;
+        position: absolute;
+        left: 16vw;
+        top:50vh;
+    }
+    .bg_img{
+        height: 370px;
+    }
+    .insta{
+        position: absolute;
+        right:100vw;
+        
+    }
+    .book1{
+        position: absolute;
+        left: 150px;
+        top: 45vh;
+        text-align: center;
+        font-size: 20px;
+    }
+    .contact_img{
+        width: 400px;
+        height: 400px;
+        margin-top: 60px;
+    }
+    .instagal{
+        position: relative;
+        right: 400px;
+        font-size: 20px;
+    }
+    
+}
+
+input{
+    width: 500px;
+    /* margin: 18px; */
+    margin-top: 18px;
+    
+}
+.msg_but{
+    background-color: white;
+    width: 250px;
+    margin-top: 18px;
+    background-color: aliceblue;
+}
+.msg_but:hover{
+ background-color: black;
+ color: white;
+}
+.gallery_bg{
+
+ background-image: url('bg2.jpg'); 
+    /* opacity: 0.5; */
+    background-size: cover; 
+    background-position: center; 
+    height: 600px;
+    width: 1600px;
+    /* margin-top: 100px; */
+    align-items: center;
+}
+.instagal{
+    position: relative;
+    top: 250px;
+    font-style: italic;
+    font-size: 100px;
+
+}
